@@ -1,52 +1,70 @@
-# Power-BI-Superstore-Sales-Dataset
-Superstore Sales Dashboard
-Project Overview
-This Power BI project analyzes the Sample - Superstore dataset through
-an interactive sales dashboard and a detailed order-information page.
-The report is designed to explore sales, profit, discount, quantity, and
-product-category performance.
-Report Pages
-1. Sales Dashboard
-The main dashboard contains: - Total Sales -- sum of Sales. -
-Total Profit -- sum of Profit. - Average Discount -- average of
-Discount. - Total Quantity -- sum of Quantity. - Category-Wise
-Sales Performance -- sales compared across product categories. -
-Regional Profit -- profit compared across regions. - Sub-Category
-Sales -- sales compared across product sub-categories. - Region
-slicer -- filters the report by region. - Category slicer --
-filters the report by category.
+# Superstore Sales Dashboard – Power BI
 
-The page also has a page-level Shipping Mode filter configured for
-Second Class and Standard Class.
-2. Order Details
-This page provides a detailed table containing fields such as: - Order
-ID fields - Ship Date (date hierarchy) - Customer Name - Segment -
-Region - State and City - Category and Sub Category - Sales, Quantity,
-and Profit - Shipping Mode
-Dataset Fields Used
-The report references the Sample - Superstore table. Fields visible in
-the report include Category, Sub Category, Sales, Profit, Discount,
-Quantity, Region, Customer Name, Order ID, Ship Date, Shipping Mode,
-Segment, State, City, and Variation.
-Tools & Technologies
-- Microsoft Power BI Desktop
-- Sample - Superstore dataset
-- Power BI visuals: cards, column chart, clustered bar chart, slicers,
-  and table
-Key Objectives
-- Review sales performance by product category and sub-category.
-- Compare profit across regions.
-- View key business metrics in KPI cards.
-- Filter the dashboard by region and category.
-- Inspect order-level information in a detailed table.
-How to Use
-1. Open Superstore Sales Dataset.pbix in Power BI Desktop.
-2. Select the Sales_Dashboard page to view the summary.
-3. Use the Region and Category slicers to filter the visuals.
-4. Review the category, regional-profit, and sub-category charts.
-5. Open Order_Details to inspect the detailed order table.
-Notes
-- This README describes the report structure and fields identified in
-  the provided PBIX file.
-- No numeric business conclusions are stated because the underlying
-  data values were not independently extracted for this README.
+## Project Overview
+**Project Name:** Superstore Sales Dashboard  
+**Tool:** Microsoft Power BI Desktop  
+**Dataset/Table:** `Sample - Superstore`  
+**Report File:** `Superstore Sales Dataset(1).pbix`
+
+This project presents Superstore sales information in an interactive Power BI report. It provides a high-level sales dashboard and a separate order-level details page for reviewing transaction information.
+
+## Report Pages
+
+### 1. Sales_Dashboard
+The main dashboard contains the following visuals:
+
+- **Sales by Category:** Column chart showing total Sales by Category.
+- **Profit by Region:** Column chart showing total Profit by Region.
+- **Sales KPI Card:** Displays Sales.
+- **Profit KPI Card:** Displays Profit.
+- **Discount KPI Card:** Displays Discount.
+- **Quantity KPI Card:** Displays Quantity.
+- **Region Slicer:** Allows the report to be filtered by Region.
+- **Category Slicer:** Allows the report to be filtered by Category.
+- **Sales by Sub-Category:** Clustered bar chart showing Sales by Sub Category.
+
+The dashboard page also has a page-level Shipping Mode filter configured for **Second Class** and **Standard Class**.
+
+### 2. Order_Details
+This page contains a table visual with order-level fields:
+
+- Order ID (three fields named `Order ID.1`, `Order ID.2`, and `Order ID.3` in the report definition)
+- Ship Date
+- Shipping Mode
+- Customer Name
+- Segment
+- City
+- State
+- Region
+- Category
+- Sub Category
+- Sales
+- Quantity
+- Profit
+
+Use this page to review the order and customer details shown in the table.
+
+## Key Analysis Areas
+- Sales performance by Category.
+- Profit performance by Region.
+- Sales contribution by Sub-Category.
+- KPI overview for Sales, Profit, Discount, and Quantity.
+- Order-level review by customer, location, shipping mode, and product category.
+
+## How to Use the Report
+1. Open `Superstore Sales Dataset(1).pbix` in Power BI Desktop.
+2. Select the **Sales_Dashboard** page to view the summary visuals.
+3. Use the **Region** and **Category** slicers to narrow the dashboard view.
+4. Review the Sales, Profit, Discount, and Quantity KPI cards.
+5. Compare Sales by Category, Profit by Region, and Sales by Sub-Category.
+6. Select **Order_Details** to inspect the order-level table.
+
+## Files
+- `Superstore Sales Dataset(1).pbix` – Power BI report file.
+- `README.md` – Project documentation.
+
+## Notes
+- This README describes the report pages and visuals found in the supplied PBIX file.
+- No unverified claims about data cleaning steps, DAX measures, relationships, or additional analysis have been included.
+- Refreshing the report may require the original dataset/source connection to be available in Power BI Desktop.
+
