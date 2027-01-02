@@ -63,6 +63,9 @@ Use this page to review the order and customer details shown in the table.
 - `Superstore Sales Dataset(1).pbix` – Power BI report file.
 - `README.md` – Project documentation.
 
+https://drive.google.com/file/d/1uRK9VZnqE7Vn1X2KkxTstPERy0amJ4fA/view?usp=sharing
+
+
 ## Notes
 - This README describes the report pages and visuals found in the supplied PBIX file.
 - No unverified claims about data cleaning steps, DAX measures, relationships, or additional analysis have been included.
